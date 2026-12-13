@@ -165,5 +165,47 @@
       }
     },
     "addCaliberToAllCloneLocations": true
+  },
+  "01b37432195bc7af465f4608": {
+    "itemTplToClone": "5c3df7d588a4501f290594e5",
+    "parentId": "5485a8684bdc2da71d8b4567",
+    "handbookParentId": "5b47574386f77428ca22b33b",
+    "handbookPriceRoubles": 85,
+    "fleaPriceRoubles": 123,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "patron_9x19_loa_rt.bundle",
+        "rcid": ""
+      },
+      "ArmorDamage": 35,
+      "Caliber": "Caliber9x19PARA",
+      "CanSellOnRagfair": true,
+      "Damage": 61,
+      "ExaminedByDefault": true,
+      "InitialSpeed": 372,
+      "PenetrationPower": 15,
+      "Tracer": true,
+      "TracerColor": "tracerRed",
+      "TracerDistance": 0,
+      "ammoType": "bullet"
+    },
+    "locales": {
+      "en": {
+        "name": "9x19mm Red Tracer",
+        "shortName": "RT",
+        "description": "A 9x19mm Parabellum Red Tracer cartridge. Intended for target designation and fire adjustment in battle (Trace color: Red). Despite featuring a steel core, the bullet in this cartridge still has difficulties piercing basic ballistic body protection, however, it can provide a significant stopping power effect on the target."
+      },
+      "po": {
+        "name": "9x19mm Red Tracer",
+        "shortName": "RT",
+        "description": "Uma munição 9x19mm Parabellum Red Tracer. Destinado à designação de alvos e ajuste de fogo em batalha (Cor do traço: Vermelho). Apesar de apresentar um núcleo de aço, a bala neste cartucho ainda tem dificuldades em perfurar a proteção balística básica do corpo, no entanto, pode fornecer um efeito significativo de poder de parada no alvo."
+      },
+      "ru": {
+        "name": "9x19мм Red Tracer",
+        "shortName": "RT",
+        "description": "Патрон 9х19мм Парабеллум Red Tracer с трассирующей пулей. Предназначен для целеуказания и корректировки огня в бою (цвет трассера: Красный). Несмотря на наличие стального сердечника, пуля в этом патроне не способна пробивать броню даже базового уровня защиты, однако может оказывать значительное останавливающее воздействие на цель при попадании."
+      }
+    },
+    "addCaliberToAllCloneLocations": true
   }
 }

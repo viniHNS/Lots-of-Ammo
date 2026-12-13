@@ -2,9 +2,9 @@
 
 # Lots of Ammo
 
-The ammo base for SPT 4.1.6: 50 new cartridges in 14 calibers and two 5.56x45 M855 ammo boxes, loaded into every magazine, chamber and cylinder that takes the caliber.
+The ammo base for SPT 4.1.6: 69 new cartridges in 17 calibers and two 5.56x45 M855 ammo boxes, loaded into every magazine, chamber and cylinder that takes the caliber.
 
-![Version](https://img.shields.io/badge/version-2.0.0-orange?style=flat)
+![Version](https://img.shields.io/badge/version-2.1.0-orange?style=flat)
 ![SPT](https://img.shields.io/badge/SPT-4.1.6-blue?style=flat)
 ![WTT-CommonLib](https://img.shields.io/badge/WTT--CommonLib-3.0.6-purple?style=flat)
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=flat&logo=dotnet)
@@ -18,8 +18,9 @@ The ammo base for SPT 4.1.6: 50 new cartridges in 14 calibers and two 5.56x45 M8
 
 ## Features
 
-- **50 cartridges** with their own models, stats, handbook prices and English names, most of them also in Brazilian Portuguese.
-- **Every gun that takes the caliber can use them.** For the calibers that already exist in the game (9x19, .300 Blackout, .357 Magnum, .338 Lapua, 7.62x51, 5.56x45, .50 AE, 12/70) the rounds are added to the same magazines, chambers and revolver cylinders as the cartridge they are based on. The .50 Beowulf, 10mm Auto, .458 SOCOM, .45-70, .410 and .700 Nitro Express rounds are listed by the guns of those calibers themselves, and the .410 and .700 Nitro rounds have no gun of their own here: they are ammo for other mods to build guns around.
+- **69 cartridges** with their own models, stats, handbook prices, and names and descriptions in English, Brazilian Portuguese and Russian.
+- **Every gun that takes the caliber can use them.** For the calibers that already exist in the game (9x19, .300 Blackout, .357 Magnum, .338 Lapua, 7.62x51, 5.56x45, .50 AE, 12/70) the rounds are added to the same magazines, chambers and revolver cylinders as the cartridge they are based on. The .50 Beowulf, 10mm Auto, .458 SOCOM, .45-70, .410, .700 Nitro Express, .380 ACP, .30-06 Springfield and .303 British rounds are listed by the guns of those calibers themselves, and the .410, .700 Nitro, .380 ACP, .30-06 and .303 rounds have no gun of their own here: they are ammo for other mods to build guns around.
+- **Four .410 rounds of its own.** An armor-piercing slug, a flechette and an explosive FRAG-410 (.410/76) and a high-pressure Magnum buckshot (.410/65), added to every .410 gun, magazine and cylinder from any mod that takes the round of the same length (see [.410, only in Lots of Ammo](#410-only-in-lots-of-ammo)). The .45-70 Government Black Powder load, the entry round of its caliber, is added the same way to every .45-70 gun that takes the Core-Lokt SP.
 - **Two 5.56x45 M855 ammo boxes**: a steel can with 420 rounds and a wooden crate with 1200.
 - **Plays well with Make Shotguns Great Again.** The 12/70, .410 and .700 Nitro rounds from [Make Shotguns Great Again](https://github.com/viniHNS/Make-Shotguns-Great-Again) are included here with the same item ids, and are only registered when that mod is not installed. It does not need this mod, and this mod does not need it.
 - **No trader offers.** The mod only registers the items; other mods (like [Little Addons](https://github.com/viniHNS/Little-Addons), which sells its rounds) decide where they are sold. Most of the 12/70 rounds and the .700 Nitro FMJ can also turn up as loot, as they do in Make Shotguns Great Again (see [Shared with MSGA](#shared-with-make-shotguns-great-again)).
@@ -36,7 +37,7 @@ Install [WTT-CommonLib](https://github.com/WelcomeToThursday/WTT-CommonLib) **3.
 └── SPT_Runtime/user/mods/LotsOfAmmo/
     ├── LotsOfAmmo.dll
     ├── bundles.json
-    ├── bundles/                    52 bundles: models and textures
+    ├── bundles/                    71 bundles: models and textures
     │   └── shared/msga/            16 copies of the Make Shotguns Great Again rounds
     └── db/
         ├── CustomItems/            one file per caliber
@@ -60,6 +61,36 @@ Damage, penetration, armor damage and velocity are the values the mod sets (the 
 | 9x19mm Federal HST | 80 | 15 | 30 | 351 | 350 |
 | 9x19mm Soft Point (SP) | 68 | 13 | 30 | 360 | 90 |
 | 9x19mm Tula | 63 | 15 | 32 | 350 | 45 |
+| 9x19mm Red Tracer | 61 | 15 | 35 | 372 | 85 |
+
+### .380 ACP
+
+| Round | Damage | Penetration | Armor damage | Muzzle velocity (m/s) | Handbook (RUB) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| .380 ACP CBC ETOG | 48 | 5 | 15 | 290 | 35 |
+| .380 ACP CBC Gold Hex | 68 | 2 | 6 | 323 | 160 |
+| .380 ACP HST Micro | 63 | 7 | 12 | 285 | 220 |
+| .380 ACP Xtreme Penetrator | 54 | 14 | 26 | 335 | 150 |
+| .380 ACP AP 4.5 | 45 | 28 | 45 | 365 | 190 |
+| .380 ACP PBK gzh | 32 | 37 | 52 | 440 | 560 |
+
+
+### .30-06 Springfield
+
+| Round | Damage | Penetration | Armor damage | Muzzle velocity (m/s) | Handbook (RUB) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| .30-06 Springfield M2 Ball | 85 | 44 | 69 | 835 | 470 |
+| .30-06 Springfield M2 AP | 78 | 58 | 78 | 828 | 1,150 |
+| .30-06 Springfield Core-Lokt PSP | 95 | 28 | 32 | 823 | 250 |
+
+### .303 British
+
+| Round | Damage | Penetration | Armor damage | Muzzle velocity (m/s) | Handbook (RUB) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| .303 British Mk VII Ball | 83 | 40 | 66 | 744 | 380 |
+| .303 British W Mk 1z AP | 74 | 52 | 75 | 762 | 980 |
+| .303 British G Mk 8 Tracer | 80 | 37 | 64 | 722 | 340 |
+| .303 British Sellier & Bellot SP | 93 | 27 | 30 | 726 | 210 |
 
 ### .300 Blackout
 
@@ -134,12 +165,22 @@ Damage, penetration, armor damage and velocity are the values the mod sets (the 
 
 | Round | Damage | Penetration | Armor damage | Muzzle velocity (m/s) | Handbook (RUB) |
 | --- | ---: | ---: | ---: | ---: | ---: |
+| .45-70 Govt Black Powder | 116 | 11 | 28 | 350 | 230 |
 | .45-70 Govt Core-Lokt SP | 132 | 18 | 40 | 405 | 420 |
 | .45-70 Govt FTX | 138 | 24 | 46 | 625 | 620 |
 | .45-70 Govt JHP | 158 | 10 | 30 | 640 | 550 |
 | .45-70 Govt Hard Cast | 126 | 36 | 62 | 587 | 980 |
 | .45-70 Govt Xtreme Penetrator | 118 | 43 | 66 | 640 | 1,270 |
 | .45-70 Govt AP | 108 | 52 | 78 | 701 | 1,780 |
+
+### .410, only in Lots of Ammo
+
+| Round | Damage | Pellets | Penetration | Armor damage | Muzzle velocity (m/s) | Handbook (RUB) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| .410/76 AP-410 armor-piercing slug | 150 | 1 | 29 | 52 | 500 | 310 |
+| .410/76 flechette | 22 | 7 | 23 | 23 | 380 | 210 |
+| .410/76 'FRAG-410' | 162 | 1 | 24 | 48 | 330 | 960 |
+| .410/65 000 buckshot Magnum | 45 | 3 | 4 | 11 | 400 | 165 |
 
 ---
 
@@ -203,11 +244,11 @@ The mod is meant to be the ammo base of other mods. Declare it in your `ModMetad
 public Dictionary<string, Range>? ModDependencies { get; init; } = new()
 {
     { "com.wtt.commonlib", new Range("~3.0.6") },
-    { "com.vinihns.lotsofammo", new Range("~2.0.0") },
+    { "com.vinihns.lotsofammo", new Range("^2.1.0") },
 };
 ```
 
-- **ModGuid** `com.vinihns.lotsofammo`, **version range** `~2.0.0` (item ids never change inside the 2.x line; new rounds may be added).
+- **ModGuid** `com.vinihns.lotsofammo`, **version range** `^2.1.0` (item ids never change inside the 2.x line and new rounds may be added, so later 2.x releases keep working; a `~2.0.0` range rejects 2.1.0).
 - **Load order.** Its loader runs at `OnLoadOrder.Preload + 1`, right after WTT-CommonLib, so every id exists when a loader at `Preload + 2` or later runs. Use that for filters, presets and offers that mention these ids.
 - **Using the ids.** List the item ids in your `Chambers`, `Cartridges` or `defAmmo` as usual. To sell a round, put an offer in your own `db/CustomAssortSchemes` (WTT-CommonLib) with the round's id as `_tpl`; `addtoTraders` in `db/CustomItems` only works for items created in the same file. Little Addons does exactly that.
 - **Ids that are always there.** The 16 shared rounds exist whether or not Make Shotguns Great Again is installed, so your mod can depend on them too.

@@ -1,0 +1,410 @@
+{
+  "ad351ce53c8957d0166f4771": {
+    "itemTplToClone": "573719762459775a626ccbc1",
+    "parentId": "5485a8684bdc2da71d8b4567",
+    "handbookParentId": "5b47574386f77428ca22b33b",
+    "handbookPriceRoubles": 35,
+    "fleaPriceRoubles": 50,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "patron_9x17_loa_etog.bundle",
+        "rcid": ""
+      },
+      "AmmoTooltipClass": "SoftTargets",
+      "ArmorDamage": 15,
+      "BallisticCoeficient": 0.095,
+      "BulletDiameterMilimeters": 9.02,
+      "BulletMassGram": 6.16,
+      "Caliber": "Caliber9x17",
+      "CanSellOnRagfair": true,
+      "Damage": 48,
+      "DurabilityBurnModificator": 0.95,
+      "ExaminedByDefault": true,
+      "FragmentationChance": 0.25,
+      "HeatFactor": 0.88,
+      "HeavyBleedingDelta": 0,
+      "InitialSpeed": 290,
+      "LightBleedingDelta": 0.1,
+      "MalfFeedChance": 0.01,
+      "MalfMisfireChance": 0.175,
+      "MisfireChance": 0.01,
+      "PenetrationChanceObstacle": 0.085,
+      "PenetrationPower": 5,
+      "ProjectileCount": 1,
+      "RarityPvE": "Common",
+      "RicochetChance": 0.065,
+      "SpeedRetardation": 7e-05,
+      "StackMaxRandom": 30,
+      "StackMaxSize": 50,
+      "StackMinRandom": 10,
+      "StaminaBurnPerDamage": 0.1152,
+      "Tracer": false,
+      "Weight": 0.01,
+      "ammoAccr": 0,
+      "ammoRec": 0,
+      "ammoType": "bullet",
+      "buckshotBullets": 0,
+      "casingMass": 3.2,
+      "casingName": ".380 ACP",
+      "casingSounds": "pistol_small"
+    },
+    "locales": {
+      "en": {
+        "name": ".380 ACP CBC ETOG",
+        "shortName": "ETOG",
+        "description": "A .380 ACP (9x17mm) CBC ETOG cartridge (Encamisado Total OGival) with a 6.2 gram (95 grain) full metal jacket round-nose bullet in a brass case, muzzle velocity about 290 m/s. A plain practice load for the range. Manufactured by CBC."
+      },
+      "po": {
+        "name": ".380 ACP CBC ETOG",
+        "shortName": "ETOG",
+        "description": "Cartucho .380 ACP (9x17mm) CBC ETOG (Encamisado Total OGival) com projétil encamisado ogival de 6,2 gramas (95 grãos) em estojo de latão, velocidade inicial de cerca de 290 m/s. Uma carga simples de treino para o estande. Fabricado pela CBC."
+      },
+      "ru": {
+        "name": ".380 ACP CBC ETOG",
+        "shortName": "ETOG",
+        "description": "Патрон .380 ACP (9x17мм) CBC ETOG (Encamisado Total OGival) с оболочечной пулей с оживальной головной частью массой 6,2 грамма (95 гран) в латунной гильзе, начальная скорость около 290 м/с. Простой тренировочный патрон для стрельбы в тире. Производитель — CBC."
+      }
+    },
+    "addCaliberToAllCloneLocations": false
+  },
+  "2a5faa7ede22e3b4fa88454a": {
+    "itemTplToClone": "57372140245977611f70ee91",
+    "parentId": "5485a8684bdc2da71d8b4567",
+    "handbookParentId": "5b47574386f77428ca22b33b",
+    "handbookPriceRoubles": 160,
+    "fleaPriceRoubles": 230,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "patron_9x17_loa_goldhex.bundle",
+        "rcid": ""
+      },
+      "AmmoTooltipClass": "Expansive",
+      "ArmorDamage": 6,
+      "BallisticCoeficient": 0.08,
+      "BulletDiameterMilimeters": 9.02,
+      "BulletMassGram": 5.51,
+      "Caliber": "Caliber9x17",
+      "CanSellOnRagfair": true,
+      "Damage": 68,
+      "DurabilityBurnModificator": 1.05,
+      "ExaminedByDefault": true,
+      "FragmentationChance": 0.2,
+      "HeatFactor": 0.95,
+      "HeavyBleedingDelta": 0.12,
+      "InitialSpeed": 323,
+      "LightBleedingDelta": 0.3,
+      "MalfFeedChance": 0.04,
+      "MalfMisfireChance": 0.175,
+      "MisfireChance": 0.01,
+      "PenetrationChanceObstacle": 0.04,
+      "PenetrationPower": 2,
+      "ProjectileCount": 1,
+      "RarityPvE": "Rare",
+      "RicochetChance": 0.02,
+      "SpeedRetardation": 7e-05,
+      "StackMaxRandom": 30,
+      "StackMaxSize": 50,
+      "StackMinRandom": 10,
+      "StaminaBurnPerDamage": 0.1152,
+      "Tracer": false,
+      "Weight": 0.009,
+      "ammoAccr": 0,
+      "ammoRec": 2,
+      "ammoType": "bullet",
+      "buckshotBullets": 0,
+      "casingMass": 3.2,
+      "casingName": ".380 ACP",
+      "casingSounds": "pistol_small"
+    },
+    "locales": {
+      "en": {
+        "name": ".380 ACP CBC Gold Hex",
+        "shortName": "Gold Hex",
+        "description": "A .380 ACP (9x17mm) CBC EXPO +P Gold Hex cartridge with an 85 grain (5.5 gram) jacketed hollow point bullet whose cavity has a hexagonal shape, in a brass case. A +P load at about 323 m/s for personal defense. Manufactured by CBC."
+      },
+      "po": {
+        "name": ".380 ACP CBC Gold Hex",
+        "shortName": "Gold Hex",
+        "description": "Cartucho .380 ACP (9x17mm) CBC EXPO +P Gold Hex com projétil de ponta oca encamisado de 85 grãos (5,5 gramas), de cavidade hexagonal, em estojo de latão. Uma carga +P de cerca de 323 m/s para defesa pessoal. Fabricado pela CBC."
+      },
+      "ru": {
+        "name": ".380 ACP CBC Gold Hex",
+        "shortName": "Gold Hex",
+        "description": "Патрон .380 ACP (9x17мм) CBC EXPO +P Gold Hex с экспансивной оболочечной пулей массой 85 гран (5,5 грамма) с шестигранной полостью в латунной гильзе. Патрон +P со скоростью около 323 м/с для самообороны. Производитель — CBC."
+      }
+    },
+    "addCaliberToAllCloneLocations": false
+  },
+  "9e2ec44fa1652a02245e6372": {
+    "itemTplToClone": "57372140245977611f70ee91",
+    "parentId": "5485a8684bdc2da71d8b4567",
+    "handbookParentId": "5b47574386f77428ca22b33b",
+    "handbookPriceRoubles": 220,
+    "fleaPriceRoubles": 320,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "patron_9x17_loa_hst.bundle",
+        "rcid": ""
+      },
+      "AmmoTooltipClass": "Expansive",
+      "ArmorDamage": 12,
+      "BallisticCoeficient": 0.1,
+      "BulletDiameterMilimeters": 9.02,
+      "BulletMassGram": 6.42,
+      "Caliber": "Caliber9x17",
+      "CanSellOnRagfair": true,
+      "Damage": 63,
+      "DurabilityBurnModificator": 0.95,
+      "ExaminedByDefault": true,
+      "FragmentationChance": 0.1,
+      "HeatFactor": 0.88,
+      "HeavyBleedingDelta": 0.15,
+      "InitialSpeed": 285,
+      "LightBleedingDelta": 0.25,
+      "MalfFeedChance": 0.03,
+      "MalfMisfireChance": 0.175,
+      "MisfireChance": 0.01,
+      "PenetrationChanceObstacle": 0.1,
+      "PenetrationPower": 7,
+      "ProjectileCount": 1,
+      "RarityPvE": "Rare",
+      "RicochetChance": 0.03,
+      "SpeedRetardation": 7e-05,
+      "StackMaxRandom": 30,
+      "StackMaxSize": 50,
+      "StackMinRandom": 10,
+      "StaminaBurnPerDamage": 0.1152,
+      "Tracer": false,
+      "Weight": 0.01,
+      "ammoAccr": 0,
+      "ammoRec": -2,
+      "ammoType": "bullet",
+      "buckshotBullets": 0,
+      "casingMass": 3.2,
+      "casingName": ".380 ACP",
+      "casingSounds": "pistol_small"
+    },
+    "locales": {
+      "en": {
+        "name": ".380 ACP HST Micro",
+        "shortName": "HST Micro",
+        "description": "A .380 ACP (9x17mm) Federal HST Micro cartridge with a 99 grain (6.4 gram) jacketed hollow point bullet with a large, deep cavity and radial cuts in the nose, in a nickel-plated brass case, muzzle velocity about 285 m/s. Intended for personal defense. Manufactured by Federal."
+      },
+      "po": {
+        "name": ".380 ACP HST Micro",
+        "shortName": "HST Micro",
+        "description": "Cartucho .380 ACP (9x17mm) Federal HST Micro com projétil de ponta oca encamisado de 99 grãos (6,4 gramas), de cavidade grande e funda e cortes radiais na ogiva, em estojo de latão niquelado, velocidade inicial de cerca de 285 m/s. Destinado à defesa pessoal. Fabricado pela Federal."
+      },
+      "ru": {
+        "name": ".380 ACP HST Micro",
+        "shortName": "HST Micro",
+        "description": "Патрон .380 ACP (9x17мм) Federal HST Micro с экспансивной оболочечной пулей массой 99 гран (6,4 грамма) с большой глубокой полостью и радиальными надрезами на головной части, в никелированной латунной гильзе, начальная скорость около 285 м/с. Предназначен для самообороны. Производитель — Federal."
+      }
+    },
+    "addCaliberToAllCloneLocations": false
+  },
+  "de167707a9d90fa565ef4edb": {
+    "itemTplToClone": "5737201124597760fc4431f1",
+    "parentId": "5485a8684bdc2da71d8b4567",
+    "handbookParentId": "5b47574386f77428ca22b33b",
+    "handbookPriceRoubles": 150,
+    "fleaPriceRoubles": 220,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "patron_9x17_loa_xp.bundle",
+        "rcid": ""
+      },
+      "AmmoTooltipClass": "Universal",
+      "ArmorDamage": 26,
+      "BallisticCoeficient": 0.12,
+      "BulletDiameterMilimeters": 9.02,
+      "BulletMassGram": 5.83,
+      "Caliber": "Caliber9x17",
+      "CanSellOnRagfair": true,
+      "Damage": 54,
+      "DurabilityBurnModificator": 1.2,
+      "ExaminedByDefault": true,
+      "FragmentationChance": 0.01,
+      "HeatFactor": 1.0,
+      "HeavyBleedingDelta": 0.15,
+      "InitialSpeed": 335,
+      "LightBleedingDelta": 0.2,
+      "MalfFeedChance": 0.04,
+      "MalfMisfireChance": 0.175,
+      "MisfireChance": 0.01,
+      "PenetrationChanceObstacle": 0.35,
+      "PenetrationPower": 14,
+      "ProjectileCount": 1,
+      "RarityPvE": "Rare",
+      "RicochetChance": 0.15,
+      "SpeedRetardation": 7e-05,
+      "StackMaxRandom": 30,
+      "StackMaxSize": 50,
+      "StackMinRandom": 10,
+      "StaminaBurnPerDamage": 0.1152,
+      "Tracer": false,
+      "Weight": 0.009,
+      "ammoAccr": 3,
+      "ammoRec": 3,
+      "ammoType": "bullet",
+      "buckshotBullets": 0,
+      "casingMass": 3.2,
+      "casingName": ".380 ACP",
+      "casingSounds": "pistol_small"
+    },
+    "locales": {
+      "en": {
+        "name": ".380 ACP Xtreme Penetrator",
+        "shortName": ".380 XP",
+        "description": "A .380 ACP (9x17mm) Underwood load with a 90 grain (5.8 gram) Lehigh Defense Xtreme Penetrator in a nickel-plated brass case, muzzle velocity about 335 m/s. A lead-free solid copper bullet, turned from bar stock, with a flat nose cut with channels. It does not expand and keeps all of its weight, driving deeper than a jacketed hollow point."
+      },
+      "po": {
+        "name": ".380 ACP Xtreme Penetrator",
+        "shortName": ".380 XP",
+        "description": "Carga .380 ACP (9x17mm) da Underwood com o Lehigh Defense Xtreme Penetrator de 90 grãos (5,8 gramas) em estojo de latão niquelado, velocidade inicial de cerca de 335 m/s. Um projétil de cobre maciço, sem chumbo, torneado a partir de barra, com o nariz chato cortado por canais. Não expande e mantém todo o peso, penetrando mais fundo que uma ponta oca encamisada."
+      },
+      "ru": {
+        "name": ".380 ACP Xtreme Penetrator",
+        "shortName": ".380 XP",
+        "description": "Заряд .380 ACP (9x17мм) Underwood с пулей Lehigh Defense Xtreme Penetrator массой 90 гран (5,8 грамма) в никелированной латунной гильзе, начальная скорость около 335 м/с. Бессвинцовая монолитная пуля из цельной меди, выточенная из прутка, с плоской головной частью с канавками. Не раскрывается и сохраняет весь вес, проникая глубже экспансивной оболочечной пули."
+      }
+    },
+    "addCaliberToAllCloneLocations": false
+  },
+  "c02906ffd139830b9ccfb831": {
+    "itemTplToClone": "5c925fa22e221601da359b7b",
+    "parentId": "5485a8684bdc2da71d8b4567",
+    "handbookParentId": "5b47574386f77428ca22b33b",
+    "handbookPriceRoubles": 190,
+    "fleaPriceRoubles": 275,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "patron_9x17_loa_ap45.bundle",
+        "rcid": ""
+      },
+      "AmmoTooltipClass": "Universal",
+      "ArmorDamage": 45,
+      "BallisticCoeficient": 0.11,
+      "BulletDiameterMilimeters": 9.02,
+      "BulletMassGram": 4.5,
+      "Caliber": "Caliber9x17",
+      "CanSellOnRagfair": true,
+      "Damage": 45,
+      "DurabilityBurnModificator": 1.5,
+      "ExaminedByDefault": true,
+      "FragmentationChance": 0.05,
+      "HeatFactor": 1.1,
+      "HeavyBleedingDelta": 0,
+      "InitialSpeed": 365,
+      "LightBleedingDelta": 0,
+      "MalfFeedChance": 0.07,
+      "MalfMisfireChance": 0.175,
+      "MisfireChance": 0.01,
+      "PenetrationChanceObstacle": 0.35,
+      "PenetrationPower": 28,
+      "ProjectileCount": 1,
+      "RarityPvE": "Superrare",
+      "RicochetChance": 0.2,
+      "SpeedRetardation": 7e-05,
+      "StackMaxRandom": 30,
+      "StackMaxSize": 50,
+      "StackMinRandom": 10,
+      "StaminaBurnPerDamage": 0.1152,
+      "Tracer": false,
+      "Weight": 0.008,
+      "ammoAccr": 0,
+      "ammoRec": 2,
+      "ammoType": "bullet",
+      "buckshotBullets": 0,
+      "casingMass": 3.2,
+      "casingName": ".380 ACP",
+      "casingSounds": "pistol_small"
+    },
+    "locales": {
+      "en": {
+        "name": ".380 ACP AP 4.5",
+        "shortName": "AP 4.5",
+        "description": "A .380 ACP (9x17mm) armor-piercing cartridge with a 4.5 gram bullet with a hardened steel core in a brass jacket, loaded to +P pressure, muzzle velocity about 365 m/s. Gives up stopping power for penetration against soft body armor at close range."
+      },
+      "po": {
+        "name": ".380 ACP AP 4.5",
+        "shortName": "AP 4.5",
+        "description": "Cartucho perfurante .380 ACP (9x17mm) com projétil de 4,5 gramas de núcleo de aço temperado e jaqueta de latão, carregado com pressão +P, velocidade inicial de cerca de 365 m/s. Troca poder de parada por penetração contra coletes leves a curta distância."
+      },
+      "ru": {
+        "name": ".380 ACP AP 4.5",
+        "shortName": "AP 4.5",
+        "description": "Бронебойный патрон .380 ACP (9x17мм) с пулей массой 4,5 грамма с сердечником из закаленной стали в латунной оболочке, снаряжен с давлением +P, начальная скорость около 365 м/с. Уступает в останавливающем действии, но лучше пробивает легкую броню на ближней дистанции."
+      }
+    },
+    "addCaliberToAllCloneLocations": false
+  },
+  "423ee9e111cdb91a788eb503": {
+    "itemTplToClone": "5efb0da7a29a85116f6ea05f",
+    "parentId": "5485a8684bdc2da71d8b4567",
+    "handbookParentId": "5b47574386f77428ca22b33b",
+    "handbookPriceRoubles": 560,
+    "fleaPriceRoubles": 810,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "patron_9x17_loa_pbk.bundle",
+        "rcid": ""
+      },
+      "AmmoTooltipClass": "ArmorPiercing",
+      "ArmorDamage": 52,
+      "BallisticCoeficient": 0.048,
+      "BulletDiameterMilimeters": 9.02,
+      "BulletMassGram": 3.6,
+      "Caliber": "Caliber9x17",
+      "CanSellOnRagfair": true,
+      "Damage": 32,
+      "DurabilityBurnModificator": 2.6,
+      "ExaminedByDefault": true,
+      "FragmentationChance": 0.05,
+      "HeatFactor": 1.15,
+      "HeavyBleedingDelta": 0,
+      "InitialSpeed": 440,
+      "LightBleedingDelta": 0,
+      "MalfFeedChance": 0.08,
+      "MalfMisfireChance": 0.175,
+      "MisfireChance": 0.01,
+      "PenetrationChanceObstacle": 0.4,
+      "PenetrationPower": 37,
+      "ProjectileCount": 1,
+      "RarityPvE": "Superrare",
+      "RicochetChance": 0.2,
+      "SpeedRetardation": 7e-05,
+      "StackMaxRandom": 30,
+      "StackMaxSize": 50,
+      "StackMinRandom": 10,
+      "StaminaBurnPerDamage": 0.1152,
+      "Tracer": false,
+      "Weight": 0.007,
+      "ammoAccr": 3,
+      "ammoRec": 5,
+      "ammoType": "bullet",
+      "buckshotBullets": 0,
+      "casingMass": 3.2,
+      "casingName": ".380 ACP",
+      "casingSounds": "pistol_small"
+    },
+    "locales": {
+      "en": {
+        "name": ".380 ACP PBK gzh",
+        "shortName": "PBK",
+        "description": "A .380 ACP (9x17mm) PBK gzh armor-piercing cartridge with a lightweight 3.6 gram bullet with a high-hardness steel core, an exposed tip and a bimetallic jacket. A high-pressure load at about 440 m/s with very little stopping power; it is made to defeat body armor."
+      },
+      "po": {
+        "name": ".380 ACP PBK gzh",
+        "shortName": "PBK",
+        "description": "Cartucho perfurante .380 ACP (9x17mm) PBK gzh com projétil leve de 3,6 gramas de núcleo de aço de alta dureza, ponta exposta e jaqueta bimetálica. Uma carga de alta pressão de cerca de 440 m/s com muito pouco poder de parada; feita para vencer coletes."
+      },
+      "ru": {
+        "name": ".380 ACP ПБК гж",
+        "shortName": "ПБК",
+        "description": "Бронебойный патрон .380 ACP (9x17мм) ПБК гж с легкой пулей массой 3,6 грамма с сердечником из высокотвердой стали, открытым наконечником и биметаллической оболочкой. Патрон высокого давления со скоростью около 440 м/с и очень слабым останавливающим действием; предназначен для пробития бронежилетов."
+      }
+    },
+    "addCaliberToAllCloneLocations": false
+  }
+}

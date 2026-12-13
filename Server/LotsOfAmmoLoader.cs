@@ -6,10 +6,9 @@ using SPTarkov.Server.Core.Models.Spt.Mod;
 
 namespace LotsOfAmmo;
 
-/// Some rounds are shared with Make Shotguns Great Again (12/70, .410 and .700 Nitro, same ids). They live in
-/// db/SharedItems/msga and are registered only when that mod is NOT installed, so it never gets duplicates and
-/// never needs this mod.
-/// </summary>
+// Some rounds are shared with Make Shotguns Great Again (12/70, .410 and .700 Nitro, same ids). They live in
+// db/SharedItems/msga and are registered only when that mod is NOT installed, so it never gets duplicates and
+// never needs this mod.
 [Injectable(TypePriority = OnLoadOrder.Preload + 1)]
 public class LotsOfAmmoLoader(
     WTTServerCommonLib.WTTServerCommonLib wttCommon,
@@ -23,6 +22,8 @@ public class LotsOfAmmoLoader(
         var assembly = Assembly.GetExecutingAssembly();
 
         await wttCommon.CustomItemServiceExtended.CreateCustomItems(assembly);
+        // Caliber name shown on the cartridges of the .380 ACP line (the game has no locale key for new calibers).
+        await wttCommon.CustomLocaleService.CreateCustomLocales(assembly);
         logger.Success("[LotsOfAmmo] Ammo and ammo boxes loaded.");
 
         if (loadedMods.Any(mod => mod.ModMetadata.ModGuid == MsgaGuid))

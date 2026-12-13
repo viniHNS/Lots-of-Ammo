@@ -1,0 +1,306 @@
+{
+  "a0ae9869d401be5ee7f1a218": {
+    "itemTplToClone": "5d6e68a8a4b9360b6c0d54e2",
+    "parentId": "5485a8684bdc2da71d8b4567",
+    "handbookParentId": "5b47574386f77428ca22b33b",
+    "handbookPriceRoubles": 310,
+    "fleaPriceRoubles": 450,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "patron_410x76_loa_ap.bundle",
+        "rcid": ""
+      },
+      "AmmoTooltipClass": "ArmorPiercing",
+      "ArmorDamage": 52,
+      "BallisticCoeficient": 0.3,
+      "BulletDiameterMilimeters": 7.6,
+      "BulletMassGram": 8.5,
+      "Caliber": "Caliber410g",
+      "CanSellOnRagfair": true,
+      "Damage": 150,
+      "DurabilityBurnModificator": 2.1,
+      "ExaminedByDefault": true,
+      "FragmentationChance": 0.03,
+      "HeatFactor": 2.3,
+      "HeavyBleedingDelta": 0.1,
+      "InitialSpeed": 500,
+      "LightBleedingDelta": 0,
+      "MalfFeedChance": 0.01,
+      "MalfMisfireChance": 0.21,
+      "MaxFragmentsCount": 0,
+      "MinFragmentsCount": 0,
+      "MisfireChance": 0.01,
+      "PenetrationChanceObstacle": 0.3,
+      "PenetrationDamageMod": 0.1,
+      "PenetrationPower": 29,
+      "PenetrationPowerDiviation": 1,
+      "ProjectileCount": 1,
+      "RarityPvE": "Superrare",
+      "RicochetChance": 0.1,
+      "SpeedRetardation": 0.00013,
+      "StackMaxSize": 20,
+      "StaminaBurnPerDamage": 0.1728,
+      "Tracer": false,
+      "Weight": 0.021,
+      "ammoAccr": 70,
+      "ammoRec": 30,
+      "ammoType": "bullet",
+      "buckshotBullets": 0,
+      "casingMass": 7.0,
+      "casingName": ".410/76",
+      "casingSounds": "shotgun_small"
+    },
+    "locales": {
+      "en": {
+        "name": ".410/76 AP-410 armor-piercing slug",
+        "shortName": "AP-410",
+        "description": "A .410/76 armor-piercing slug: a hardened steel penetrator in a sabot that falls away at the muzzle, 8.5 grams at about 500 m/s. A scaled-down take on the AP-20 12/70 slug, built to punch through body armor and barriers that stop plain lead slugs."
+      },
+      "po": {
+        "name": ".410/76 Balote Perfurante AP-410",
+        "shortName": "AP-410",
+        "description": "Balote perfurante .410/76: um penetrador de aço temperado num sabot que se solta na boca do cano, 8,5 gramas a cerca de 500 m/s. Uma versão reduzida do balote AP-20 de 12/70, feita para atravessar coletes e barreiras que detêm os balotes de chumbo comuns."
+      },
+      "ru": {
+        "name": ".410/76 бронебойная пуля AP-410",
+        "shortName": "AP-410",
+        "description": "Бронебойная пуля .410/76: пенетратор из закаленной стали в сабо, которое отделяется у дульного среза; масса 8,5 грамма, скорость около 500 м/с. Уменьшенный аналог пули AP-20 калибра 12/70, предназначенный для пробития бронежилетов и преград, которые останавливают обычные свинцовые пули."
+      }
+    },
+    "addCaliberToAllCloneLocations": false
+  },
+  "b6b025b308d30e4a1ab61b12": {
+    "itemTplToClone": "5a38ebd9c4a282000d722a5b",
+    "parentId": "5485a8684bdc2da71d8b4567",
+    "handbookParentId": "5b47574386f77428ca22b33b",
+    "handbookPriceRoubles": 165,
+    "fleaPriceRoubles": 240,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "patron_410x65_loa_buckshot_magnum.bundle",
+        "rcid": ""
+      },
+      "AmmoTooltipClass": "SoftTargets",
+      "ArmorDamage": 11,
+      "BallisticCoeficient": 0.035,
+      "BulletDiameterMilimeters": 9.14,
+      "BulletMassGram": 4.53,
+      "Caliber": "Caliber410g",
+      "CanSellOnRagfair": true,
+      "Damage": 45,
+      "DurabilityBurnModificator": 1.5,
+      "ExaminedByDefault": true,
+      "FragmentationChance": 0,
+      "HeatFactor": 2.1,
+      "HeavyBleedingDelta": 0,
+      "InitialSpeed": 400,
+      "LightBleedingDelta": 0.1,
+      "MalfFeedChance": 0.01,
+      "MalfMisfireChance": 0.266,
+      "MaxFragmentsCount": 0,
+      "MinFragmentsCount": 0,
+      "MisfireChance": 0.01,
+      "PenetrationChanceObstacle": 0.02,
+      "PenetrationPower": 4,
+      "PenetrationPowerDiviation": 1,
+      "ProjectileCount": 3,
+      "RarityPvE": "Common",
+      "RicochetChance": 0,
+      "SpeedRetardation": 0.00013,
+      "StackMaxSize": 20,
+      "StaminaBurnPerDamage": 0.09504,
+      "Tracer": false,
+      "Weight": 0.028,
+      "ammoAccr": -8,
+      "ammoRec": 15,
+      "ammoType": "buckshot",
+      "buckshotBullets": 3,
+      "casingMass": 6.0,
+      "casingName": ".410/65",
+      "casingSounds": "shotgun_small"
+    },
+    "locales": {
+      "en": {
+        "name": ".410/65 000 buckshot Magnum",
+        "shortName": ".410 000 Mag",
+        "description": "A high-pressure .410/65 load with three 000 buckshot pellets in a case with a tall brass head. Loaded hot: about 400 m/s against 330 m/s for standard .410 buckshot, so each pellet hits harder and carries farther, with a noticeably sharper recoil."
+      },
+      "po": {
+        "name": ".410/65 chumbo grosso 000 Magnum",
+        "shortName": ".410 000 Mag",
+        "description": "Carga .410/65 de alta pressão com três bagos de chumbo grosso 000, em estojo de culote alto de latão. Carregada forte: cerca de 400 m/s contra 330 m/s do chumbo grosso .410 comum, então cada bago bate mais forte e vai mais longe, com um recuo bem mais seco."
+      },
+      "ru": {
+        "name": ".410/65 картечь 000 Magnum",
+        "shortName": ".410 000 Mag",
+        "description": "Патрон .410/65 высокого давления с тремя картечинами 000 в гильзе с высоким латунным донцем. Снаряжен мощно: около 400 м/с против 330 м/с у обычной картечи .410, поэтому каждая картечина бьет сильнее и летит дальше, но отдача заметно резче."
+      }
+    },
+    "addCaliberToAllCloneLocations": false
+  },
+  "d3df42e5726f078825dac891": {
+    "itemTplToClone": "5d6e6911a4b9361bd5780d52",
+    "parentId": "5485a8684bdc2da71d8b4567",
+    "handbookParentId": "5b47574386f77428ca22b33b",
+    "handbookPriceRoubles": 210,
+    "fleaPriceRoubles": 305,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "patron_410x76_loa_flechette.bundle",
+        "rcid": ""
+      },
+      "AmmoTooltipClass": "Universal",
+      "ArmorDamage": 23,
+      "BallisticCoeficient": 0.25,
+      "BulletDiameterMilimeters": 2.0,
+      "BulletMassGram": 0.45,
+      "Caliber": "Caliber410g",
+      "CanSellOnRagfair": true,
+      "Damage": 22,
+      "DurabilityBurnModificator": 1.5,
+      "ExaminedByDefault": true,
+      "FragmentationChance": 0,
+      "HeatFactor": 2.05,
+      "HeavyBleedingDelta": 0.15,
+      "InitialSpeed": 380,
+      "LightBleedingDelta": 0.15,
+      "MalfFeedChance": 0.01,
+      "MalfMisfireChance": 0.21,
+      "MaxFragmentsCount": 0,
+      "MinFragmentsCount": 0,
+      "MisfireChance": 0.01,
+      "PenetrationChanceObstacle": 0.2,
+      "PenetrationDamageMod": 0.04,
+      "PenetrationPower": 23,
+      "PenetrationPowerDiviation": 1,
+      "ProjectileCount": 7,
+      "RarityPvE": "Rare",
+      "RicochetChance": 0,
+      "SpeedRetardation": 0.00013,
+      "StackMaxSize": 20,
+      "StaminaBurnPerDamage": 0.144,
+      "Tracer": false,
+      "Weight": 0.03,
+      "ammoAccr": -8,
+      "ammoRec": 0,
+      "ammoType": "buckshot",
+      "buckshotBullets": 7,
+      "casingMass": 7.0,
+      "casingName": ".410/76",
+      "casingSounds": "shotgun_small"
+    },
+    "locales": {
+      "en": {
+        "name": ".410/76 flechette",
+        "shortName": "Flechette",
+        "description": "A .410/76 shell loaded with seven sharp steel flechettes in place of lead shot. Slim darts that keep their line better than round pellets and bite deeper into cover and armor."
+      },
+      "po": {
+        "name": ".410/76 flechette",
+        "shortName": "Flechette",
+        "description": "Cartucho .410/76 carregado com sete flechettes de aço afiadas no lugar do chumbo. Dardos finos que mantêm melhor a trajetória que os bagos redondos e penetram mais fundo em cobertura e coletes."
+      },
+      "ru": {
+        "name": ".410/76 флешетта",
+        "shortName": "Флешетта",
+        "description": "Патрон .410/76, снаряженный семью острыми стальными флешеттами вместо свинцовой дроби. Тонкие стрелки лучше держат траекторию, чем круглая картечь, и глубже проникают в укрытия и броню."
+      }
+    },
+    "addCaliberToAllCloneLocations": false
+  },
+  "7991784067e0516ca504cf79": {
+    "itemTplToClone": "5d6e6a53a4b9361bd473feec",
+    "parentId": "5485a8684bdc2da71d8b4567",
+    "handbookParentId": "5b47574386f77428ca22b33b",
+    "handbookPriceRoubles": 960,
+    "fleaPriceRoubles": 1390,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "patron_410x76_loa_frag.bundle",
+        "rcid": ""
+      },
+      "AmmoTooltipClass": "SoftTargets",
+      "ArmorDamage": 48,
+      "ArmorDistanceDistanceDamage": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "BallisticCoeficient": 0.2,
+      "Blindness": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "BulletDiameterMilimeters": 10.4,
+      "BulletMassGram": 16,
+      "Caliber": "Caliber410g",
+      "CanSellOnRagfair": true,
+      "Contusion": {
+        "x": 0.8,
+        "y": 2.4,
+        "z": 5
+      },
+      "Damage": 162,
+      "DurabilityBurnModificator": 1.8,
+      "ExaminedByDefault": true,
+      "ExplosionStrength": 20,
+      "ExplosionType": "smallgrenade_expl",
+      "FragmentType": "5943d9c186f7745a13413ac9",
+      "FragmentationChance": 0.1,
+      "FragmentsCount": 4,
+      "FuzeArmTimeSec": 0.02,
+      "HasGrenaderComponent": true,
+      "HeatFactor": 2.5,
+      "HeavyBleedingDelta": 0.05,
+      "InitialSpeed": 330,
+      "LightBleedingDelta": 0.2,
+      "MalfFeedChance": 0.05,
+      "MalfMisfireChance": 0.1,
+      "MaxExplosionDistance": 0.8,
+      "MaxFragmentsCount": 2,
+      "MinExplosionDistance": 0.4,
+      "MinFragmentsCount": 1,
+      "MisfireChance": 0.02,
+      "PenetrationChanceObstacle": 0.15,
+      "PenetrationDamageMod": 0,
+      "PenetrationPower": 24,
+      "PenetrationPowerDiviation": 1,
+      "ProjectileCount": 1,
+      "RarityPvE": "Superrare",
+      "RicochetChance": 0.1,
+      "ShowBullet": true,
+      "ShowHitEffectOnExplode": false,
+      "SpeedRetardation": 0.00013,
+      "StackMaxSize": 20,
+      "StaminaBurnPerDamage": 0.3,
+      "Tracer": false,
+      "Weight": 0.024,
+      "ammoAccr": 100,
+      "ammoRec": 15,
+      "ammoType": "bullet",
+      "buckshotBullets": 0,
+      "casingMass": 7.0,
+      "casingName": ".410/76",
+      "casingSounds": "shotgun_small"
+    },
+    "locales": {
+      "en": {
+        "name": ".410/76 'FRAG-410'",
+        "shortName": "FRAG-410",
+        "description": "An experimental .410/76 shell with a small high-explosive warhead in place of a slug. The warhead arms a few meters from the muzzle and detonates on impact, throwing shrapnel and a concussive blast. Do not fire it at point-blank range: the blast can hurt the shooter."
+      },
+      "po": {
+        "name": ".410/76 'FRAG-410'",
+        "shortName": "FRAG-410",
+        "description": "Cartucho experimental .410/76 com uma pequena ogiva de alto poder explosivo no lugar do balote. A ogiva arma a alguns metros da boca do cano e detona no impacto, lançando estilhaços e uma onda de concussão. Não dispare à queima-roupa: a explosão pode ferir o atirador."
+      },
+      "ru": {
+        "name": ".410/76 \"FRAG-410\"",
+        "shortName": "FRAG-410",
+        "description": "Экспериментальный патрон .410/76 с небольшой осколочно-фугасной боевой частью вместо пули. Боевая часть взводится в нескольких метрах от дульного среза и детонирует при попадании, разбрасывая осколки и создавая контузящую волну. Не стрелять в упор: взрыв может ранить самого стрелка."
+      }
+    },
+    "addCaliberToAllCloneLocations": false
+  }
+}
