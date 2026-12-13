@@ -4,7 +4,7 @@
 
 The ammo base for SPT 4.1.6: 69 new cartridges in 17 calibers and two 5.56x45 M855 ammo boxes, loaded into every magazine, chamber and cylinder that takes the caliber.
 
-![Version](https://img.shields.io/badge/version-2.1.0-orange?style=flat)
+![Version](https://img.shields.io/badge/version-2.0.1-orange?style=flat)
 ![SPT](https://img.shields.io/badge/SPT-4.1.6-blue?style=flat)
 ![WTT-CommonLib](https://img.shields.io/badge/WTT--CommonLib-3.0.6-purple?style=flat)
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=flat&logo=dotnet)
@@ -244,11 +244,11 @@ The mod is meant to be the ammo base of other mods. Declare it in your `ModMetad
 public Dictionary<string, Range>? ModDependencies { get; init; } = new()
 {
     { "com.wtt.commonlib", new Range("~3.0.6") },
-    { "com.vinihns.lotsofammo", new Range("^2.1.0") },
+    { "com.vinihns.lotsofammo", new Range("~2.0.0") },
 };
 ```
 
-- **ModGuid** `com.vinihns.lotsofammo`, **version range** `^2.1.0` (item ids never change inside the 2.x line and new rounds may be added, so later 2.x releases keep working; a `~2.0.0` range rejects 2.1.0).
+- **ModGuid** `com.vinihns.lotsofammo`, **version range** `~2.0.0` (item ids never change inside the 2.x line; new rounds may be added). If your mod lists a round added in 2.0.1 (the four .410 rounds of its own, .380 ACP, 9x19 Red Tracer, .45-70 Black Powder, .30-06 Springfield, .303 British), use `~2.0.1`.
 - **Load order.** Its loader runs at `OnLoadOrder.Preload + 1`, right after WTT-CommonLib, so every id exists when a loader at `Preload + 2` or later runs. Use that for filters, presets and offers that mention these ids.
 - **Using the ids.** List the item ids in your `Chambers`, `Cartridges` or `defAmmo` as usual. To sell a round, put an offer in your own `db/CustomAssortSchemes` (WTT-CommonLib) with the round's id as `_tpl`; `addtoTraders` in `db/CustomItems` only works for items created in the same file. Little Addons does exactly that.
 - **Ids that are always there.** The 16 shared rounds exist whether or not Make Shotguns Great Again is installed, so your mod can depend on them too.
