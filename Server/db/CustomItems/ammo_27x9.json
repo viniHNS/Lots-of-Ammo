@@ -1,0 +1,138 @@
+{
+  "fbb7603c63bd078f0aeff061": {
+    "itemTplToClone": "573719762459775a626ccbc1",
+    "parentId": "5485a8684bdc2da71d8b4567",
+    "handbookParentId": "5b47574386f77428ca22b33b",
+    "handbookPriceRoubles": 120,
+    "fleaPriceRoubles": 175,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "patron_27x9_loa_fmj.bundle",
+        "rcid": ""
+      },
+      "AmmoTooltipClass": "SoftTargets",
+      "ArmorDamage": 3,
+      "BallisticCoeficient": 0.03,
+      "BulletDiameterMilimeters": 2.7,
+      "BulletMassGram": 0.2,
+      "Caliber": "Caliber27x9",
+      "CanSellOnRagfair": true,
+      "Damage": 6,
+      "DurabilityBurnModificator": 0.7,
+      "ExaminedByDefault": true,
+      "FragmentationChance": 0.02,
+      "HeatFactor": 0.85,
+      "HeavyBleedingDelta": 0,
+      "InitialSpeed": 200,
+      "LightBleedingDelta": 0.02,
+      "MalfFeedChance": 0.03,
+      "MalfMisfireChance": 0.175,
+      "MisfireChance": 0.05,
+      "PenetrationChanceObstacle": 0.02,
+      "PenetrationPower": 2,
+      "ProjectileCount": 1,
+      "RarityPvE": "Rare",
+      "RicochetChance": 0.15,
+      "SpeedRetardation": 7e-05,
+      "StackMaxRandom": 60,
+      "StackMaxSize": 100,
+      "StackMinRandom": 20,
+      "StaminaBurnPerDamage": 0.1152,
+      "Tracer": false,
+      "Weight": 0.001,
+      "ammoAccr": -10,
+      "ammoRec": 0,
+      "ammoType": "bullet",
+      "buckshotBullets": 0,
+      "casingMass": 2,
+      "casingName": "2mm Kolibri",
+      "casingSounds": "pistol_small"
+    },
+    "locales": {
+      "en": {
+        "name": "2mm Kolibri FMJ",
+        "shortName": "Kolibri FMJ",
+        "description": "The 2mm Kolibri (2.7x9mm) is the smallest centerfire cartridge ever sold commercially, designed by Austrian watchmaker Franz Pfannl for his Kolibri (\"hummingbird\") pocket pistol and introduced in 1914. A 3-grain (0.2 g) full metal jacket bullet leaves the muzzle at about 200 m/s with roughly 4 joules of energy, about what an air pistol delivers. The bore was too small to be rifled, so the bullet does not even spin. Period sources credit it with 10 to 40 mm of pine board. Today it is mostly a collector's curiosity, and priced like one."
+      },
+      "po": {
+        "name": "2mm Kolibri FMJ",
+        "shortName": "Kolibri FMJ",
+        "description": "O 2mm Kolibri (2,7x9mm) é o menor cartucho de fogo central já vendido comercialmente, projetado pelo relojoeiro austríaco Franz Pfannl para a sua pistola de bolso Kolibri (\"beija-flor\") e lançado em 1914. Um projétil encamisado de 3 grãos (0,2 g) sai do cano a cerca de 200 m/s com uns 4 joules de energia, mais ou menos o de uma pistola de ar comprimido. O cano era pequeno demais para ter raiamento, então o projétil nem gira. Fontes da época falam em 10 a 40 mm de tábua de pinho. Hoje é sobretudo uma curiosidade de colecionador, e custa como tal."
+      },
+      "ru": {
+        "name": "2mm Kolibri FMJ",
+        "shortName": "Kolibri FMJ",
+        "description": "Патрон 2mm Kolibri (2,7x9 мм) — самый маленький центральнобойный патрон из когда-либо продававшихся. Его разработал австрийский часовщик Франц Пфанль для своего карманного пистолета Kolibri («колибри»), представленного в 1914 году. Оболочечная пуля массой 3 грана (0,2 г) покидает ствол со скоростью около 200 м/с и энергией примерно 4 Дж — примерно как у пневматического пистолета. Канал ствола слишком мал для нарезов, поэтому пуля даже не вращается. Источники того времени приписывают ей пробитие сосновой доски толщиной от 10 до 40 мм. Сегодня это в основном диковинка для коллекционеров, и стоит она соответственно."
+      }
+    },
+    "addCaliberToAllCloneLocations": false
+  },
+  "dccc8bc84e345075746d7829": {
+    "itemTplToClone": "57372140245977611f70ee91",
+    "parentId": "5485a8684bdc2da71d8b4567",
+    "handbookParentId": "5b47574386f77428ca22b33b",
+    "handbookPriceRoubles": 180,
+    "fleaPriceRoubles": 260,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "patron_27x9_loa_hp.bundle",
+        "rcid": ""
+      },
+      "AmmoTooltipClass": "Expansive",
+      "ArmorDamage": 1,
+      "BallisticCoeficient": 0.022,
+      "BulletDiameterMilimeters": 2.7,
+      "BulletMassGram": 0.16,
+      "Caliber": "Caliber27x9",
+      "CanSellOnRagfair": true,
+      "Damage": 9,
+      "DurabilityBurnModificator": 0.7,
+      "ExaminedByDefault": true,
+      "FragmentationChance": 0.2,
+      "HeatFactor": 0.85,
+      "HeavyBleedingDelta": 0,
+      "InitialSpeed": 225,
+      "LightBleedingDelta": 0.05,
+      "MalfFeedChance": 0.02,
+      "MalfMisfireChance": 0.175,
+      "MisfireChance": 0.01,
+      "PenetrationChanceObstacle": 0.01,
+      "PenetrationPower": 1,
+      "ProjectileCount": 1,
+      "RarityPvE": "Rare",
+      "RicochetChance": 0.02,
+      "SpeedRetardation": 7e-05,
+      "StackMaxRandom": 60,
+      "StackMaxSize": 100,
+      "StackMinRandom": 20,
+      "StaminaBurnPerDamage": 0.19584,
+      "Tracer": false,
+      "Weight": 0.001,
+      "ammoAccr": -10,
+      "ammoRec": -10,
+      "ammoType": "bullet",
+      "buckshotBullets": 0,
+      "casingMass": 2,
+      "casingName": "2mm Kolibri",
+      "casingSounds": "pistol_small"
+    },
+    "locales": {
+      "en": {
+        "name": "2mm Kolibri HP",
+        "shortName": "Kolibri HP",
+        "description": "The 2mm Kolibri (2.7x9mm) is the smallest centerfire cartridge ever sold commercially, introduced in 1914 for Franz Pfannl's Kolibri pocket pistol. Only full metal jacket rounds were ever made; this is a modern boutique hollow point load for collectors who asked \"what if?\". A 2.5-grain (0.16 g) bullet with a cavity about as wide as a pencil lead, at about 225 m/s and 4 joules. It hits a little harder than the FMJ and stops in almost anything."
+      },
+      "po": {
+        "name": "2mm Kolibri HP",
+        "shortName": "Kolibri HP",
+        "description": "O 2mm Kolibri (2,7x9mm) é o menor cartucho de fogo central já vendido comercialmente, lançado em 1914 para a pistola de bolso Kolibri de Franz Pfannl. Só existiram cartuchos encamisados; esta é uma carga boutique moderna de ponta oca para colecionadores que perguntaram \"e se?\". Um projétil de 2,5 grãos (0,16 g) com uma cavidade da largura de um grafite de lapiseira, a cerca de 225 m/s e 4 joules. Bate um pouco mais forte que a FMJ e para em quase qualquer coisa."
+      },
+      "ru": {
+        "name": "2mm Kolibri HP",
+        "shortName": "Kolibri HP",
+        "description": "Патрон 2mm Kolibri (2,7x9 мм) — самый маленький центральнобойный патрон из когда-либо продававшихся, представленный в 1914 году для карманного пистолета Kolibri Франца Пфанля. Выпускались только патроны с оболочечной пулей; это современное штучное снаряжение с экспансивной пулей для коллекционеров, которые спросили «а что, если?». Пуля массой 2,5 грана (0,16 г) с полостью шириной примерно с грифель карандаша, скорость около 225 м/с, энергия 4 Дж. Бьёт чуть сильнее FMJ и застревает почти в чём угодно."
+      }
+    },
+    "addCaliberToAllCloneLocations": false
+  }
+}

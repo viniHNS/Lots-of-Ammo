@@ -2,9 +2,9 @@
 
 # Lots of Ammo
 
-The ammo base for SPT 4.1.6: 69 new cartridges in 17 calibers and two 5.56x45 M855 ammo boxes, loaded into every magazine, chamber and cylinder that takes the caliber.
+The ammo base for SPT 4.1.6: 71 new cartridges in 18 calibers and two 5.56x45 M855 ammo boxes, loaded into every magazine, chamber and cylinder that takes the caliber.
 
-![Version](https://img.shields.io/badge/version-2.0.1-orange?style=flat)
+![Version](https://img.shields.io/badge/version-2.0.2-orange?style=flat)
 ![SPT](https://img.shields.io/badge/SPT-4.1.6-blue?style=flat)
 ![WTT-CommonLib](https://img.shields.io/badge/WTT--CommonLib-3.0.6-purple?style=flat)
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=flat&logo=dotnet)
@@ -18,8 +18,8 @@ The ammo base for SPT 4.1.6: 69 new cartridges in 17 calibers and two 5.56x45 M8
 
 ## Features
 
-- **69 cartridges** with their own models, stats, handbook prices, and names and descriptions in English, Brazilian Portuguese and Russian.
-- **Every gun that takes the caliber can use them.** For the calibers that already exist in the game (9x19, .300 Blackout, .357 Magnum, .338 Lapua, 7.62x51, 5.56x45, .50 AE, 12/70) the rounds are added to the same magazines, chambers and revolver cylinders as the cartridge they are based on. The .50 Beowulf, 10mm Auto, .458 SOCOM, .45-70, .410, .700 Nitro Express, .380 ACP, .30-06 Springfield and .303 British rounds are listed by the guns of those calibers themselves, and the .410, .700 Nitro, .380 ACP, .30-06 and .303 rounds have no gun of their own here: they are ammo for other mods to build guns around.
+- **71 cartridges** with their own models, stats, handbook prices, and names and descriptions in English, Brazilian Portuguese and Russian.
+- **Every gun that takes the caliber can use them.** For the calibers that already exist in the game (9x19, .300 Blackout, .357 Magnum, .338 Lapua, 7.62x51, 5.56x45, .50 AE, 12/70) the rounds are added to the same magazines, chambers and revolver cylinders as the cartridge they are based on. The .50 Beowulf, 10mm Auto, .458 SOCOM, .45-70, .410, .700 Nitro Express, .380 ACP, .30-06 Springfield, .303 British and 2mm Kolibri rounds are listed by the guns of those calibers themselves, and the .410, .700 Nitro, .380 ACP, .30-06, .303 and 2mm Kolibri rounds have no gun of their own here: they are ammo for other mods to build guns around.
 - **Four .410 rounds of its own.** An armor-piercing slug, a flechette and an explosive FRAG-410 (.410/76) and a high-pressure Magnum buckshot (.410/65), added to every .410 gun, magazine and cylinder from any mod that takes the round of the same length (see [.410, only in Lots of Ammo](#410-only-in-lots-of-ammo)). The .45-70 Government Black Powder load, the entry round of its caliber, is added the same way to every .45-70 gun that takes the Core-Lokt SP.
 - **Two 5.56x45 M855 ammo boxes**: a steel can with 420 rounds and a wooden crate with 1200.
 - **Plays well with Make Shotguns Great Again.** The 12/70, .410 and .700 Nitro rounds from [Make Shotguns Great Again](https://github.com/viniHNS/Make-Shotguns-Great-Again) are included here with the same item ids, and are only registered when that mod is not installed. It does not need this mod, and this mod does not need it.
@@ -37,7 +37,7 @@ Install [WTT-CommonLib](https://github.com/WelcomeToThursday/WTT-CommonLib) **3.
 └── SPT_Runtime/user/mods/LotsOfAmmo/
     ├── LotsOfAmmo.dll
     ├── bundles.json
-    ├── bundles/                    71 bundles: models and textures
+    ├── bundles/                    73 bundles: models and textures
     │   └── shared/msga/            16 copies of the Make Shotguns Great Again rounds
     └── db/
         ├── CustomItems/            one file per caliber
@@ -74,6 +74,12 @@ Damage, penetration, armor damage and velocity are the values the mod sets (the 
 | .380 ACP AP 4.5 | 45 | 28 | 45 | 365 | 190 |
 | .380 ACP PBK gzh | 32 | 37 | 52 | 440 | 560 |
 
+### 2mm Kolibri
+
+| Round | Damage | Penetration | Armor damage | Muzzle velocity (m/s) | Handbook (RUB) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2mm Kolibri FMJ | 6 | 2 | 3 | 200 | 120 |
+| 2mm Kolibri HP | 9 | 1 | 1 | 225 | 180 |
 
 ### .30-06 Springfield
 
@@ -248,7 +254,7 @@ public Dictionary<string, Range>? ModDependencies { get; init; } = new()
 };
 ```
 
-- **ModGuid** `com.vinihns.lotsofammo`, **version range** `~2.0.0` (item ids never change inside the 2.x line; new rounds may be added). If your mod lists a round added in 2.0.1 (the four .410 rounds of its own, .380 ACP, 9x19 Red Tracer, .45-70 Black Powder, .30-06 Springfield, .303 British), use `~2.0.1`.
+- **ModGuid** `com.vinihns.lotsofammo`, **version range** `~2.0.0` (item ids never change inside the 2.x line; new rounds may be added). If your mod lists a round added in 2.0.1 (the four .410 rounds of its own, .380 ACP, 9x19 Red Tracer, .45-70 Black Powder, .30-06 Springfield, .303 British), use `~2.0.1`; if it lists a 2mm Kolibri round (added in 2.0.2), use `~2.0.2`.
 - **Load order.** Its loader runs at `OnLoadOrder.Preload + 1`, right after WTT-CommonLib, so every id exists when a loader at `Preload + 2` or later runs. Use that for filters, presets and offers that mention these ids.
 - **Using the ids.** List the item ids in your `Chambers`, `Cartridges` or `defAmmo` as usual. To sell a round, put an offer in your own `db/CustomAssortSchemes` (WTT-CommonLib) with the round's id as `_tpl`; `addtoTraders` in `db/CustomItems` only works for items created in the same file. Little Addons does exactly that.
 - **Ids that are always there.** The 16 shared rounds exist whether or not Make Shotguns Great Again is installed, so your mod can depend on them too.
